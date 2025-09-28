@@ -1,0 +1,6 @@
+[submodule "Mars-Rover-Program"]
+	path = Mars-Rover-Program
+	url = https://github.com/PavithraSivaraman/Mars-Rover-Program.git
+[submodule "Design-Patterns"]
+	path = Design-Patterns
+	url = https://github.com/PavithraSivaraman/Design-Patterns.git
